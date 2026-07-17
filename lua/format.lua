@@ -1,4 +1,5 @@
 vim.cmd("colorscheme tokyonight-night")
+vim.cmd("colorscheme monokai-pro")
 
 -- terraform indent settings
 vim.api.nvim_create_autocmd("FileType", {

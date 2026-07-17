@@ -184,6 +184,15 @@ return {
 		priority = 1000,
 		opts = {},
 	},
+    {
+      "loctvl842/monokai-pro.nvim",
+      lazy = false,
+      priority = 1000,
+      config = function()
+        require("monokai-pro").setup()
+        vim.cmd.colorscheme("monokai-pro")
+      end,
+    },
 	{ "lukas-reineke/indent-blankline.nvim", main = "ibl", opts = {} },
 	{ "sindrets/diffview.nvim" },
 	{
